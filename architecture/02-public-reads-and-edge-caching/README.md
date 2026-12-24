@@ -56,4 +56,6 @@ All error responses return JSON with `Cache-Control: no-store` and `X-Gita-Cache
 | Production Firestore read savings & max concurrency | **Unmeasured** | Requires correlating Cloudflare cache metrics with Account A Firestore reads |
 | Direct Firestore bypass surface | **Pending Audit** | Checked-in `firestore.rules` (`match /{document=**}`) must be verified locked in production |
 
+**Related Engineering Docs:** [System Design Guide (Medium)](https://kuldeep1a.medium.com/public-reads-without-redis-designing-an-edge-cached-request-lifecycle-with-cloudflare-workers-e99fc47cefdf), [Edge-Case & Scaling Analysis (Substack)](https://kuldeep1a.substack.com/p/beyond-the-architecture-diagram)
+
 _Written by Kuldeep Dhangar · [LinkedIn](https://www.linkedin.com/in/Kuldeep1A)_
