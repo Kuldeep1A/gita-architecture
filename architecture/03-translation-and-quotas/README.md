@@ -94,6 +94,6 @@ _(`layers` is strictly validated for Yoga Sutra only; Pydantic rejects unknown k
 
 ---
 
-**Related Engineering Docs:** [System Design Guide (Medium)](MEDIUM_URL) · [Edge-Case & Concurrency Analysis (Substack)](SUBSTACK_URL)
+**Related Engineering Docs:** [System Design Guide (Medium)](https://kuldeep1a.medium.com/guarding-paid-apis-without-redis-single-flight-caching-content-hashes-and-transactional-98fe2dd81a38), [Edge-Case & Concurrency Analysis (Substack)](https://kuldeep1a.substack.com/p/protecting-paid-apis-under-concurrency)
 
 _Documented by Kuldeep Dhangar · [LinkedIn](https://www.linkedin.com/in/Kuldeep1A)_
