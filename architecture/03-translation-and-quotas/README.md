@@ -17,7 +17,7 @@ Unlike public scripture reads, on-demand translation invokes a paid external API
 
 The design puts four cheap, fail-fast gates in front of Google Cloud Translation v3: free stored fast-exits, a single-flight in-memory LRU cache, a durable SHA-256 hash cache in Account B Firestore, and an atomic pre-flight character reservation with failure refunds.
 
-![Translation and quotas request flow](./assets/translation-and-quotas.jpg)
+![Translation and quotas request flow](./assets/translation-and-quotas.png)
 
 ---
 
