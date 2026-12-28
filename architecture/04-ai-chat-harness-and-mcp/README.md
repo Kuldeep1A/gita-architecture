@@ -94,4 +94,6 @@ _(Production defaults; local development profiles relax burst and daily caps for
 
 ---
 
+**Related Engineering Docs:** [System Design Guide (Medium)](https://kuldeep1a.medium.com/designing-a-production-ai-chat-harness-pre-spend-gates-atomic-llm-budgets-verified-citations-31874e0b6fc5), [Production Trade-Offs & Edge Cases (Substack)](https://kuldeep1a.substack.com/p/why-prompts-arent-guardrails)
+
 _Documented by Kuldeep Dhangar [LinkedIn](https://www.linkedin.com/in/Kuldeep1A)_
