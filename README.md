@@ -33,6 +33,7 @@ Each plan documents one core engineering layer - covering the architecture, requ
 | **02** | Edge caching, proxy hygiene, Protobuf delivery & keyless Firestore reads | [Public Reads and Edge Caching](./architecture/02-public-reads-and-edge-caching/README.md) |
 | **03** | Multi-tier translation caching, single-flight coalescing & atomic cost quotas | [Translation and Quotas](./architecture/03-translation-and-quotas/README.md) |
 | **04** | Grounded ADK/Gemini chat harness, pre-spend gates, verified citations & local MCP | [AI Chat Harness and Local MCP](./architecture/04-ai-chat-harness-and-mcp/README.md) |
+| **05** | Gemini Live **(Gemini 4 Live)** WebSocket admission, rolling 24h quotas, `480 ms` First Audio Gate & same-socket ADK supervision | [Live Voice and Supervision](./architecture/05-live-voice-and-supervision/README.md) |
 
 ---
 
@@ -43,7 +44,8 @@ gita-architecture/
 ├── architecture/
 │   ├── 02-public-reads-and-edge-caching/ # Edge caching & public read path
 │   ├── 03-translation-and-quotas/        # Paid translation & atomic budgets
-│   └── 04-ai-chat-harness-and-mcp/       # AI chat harness & local stdio MCP
+│   ├── 04-ai-chat-harness-and-mcp/      # AI chat harness & local MCP
+│   └── 05-live-voice-and-supervision/   # Gemini Live (Gemini 4 Live) voice & ADK supervision
 ├── diagrams/
 │   └── repo/                             # Private repo preview screenshots
 └── README.md
