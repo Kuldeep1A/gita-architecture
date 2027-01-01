@@ -312,4 +312,6 @@ _Standalone file: [`code/adk_live_guards.py`](./code/adk_live_guards.py)_
 
 ---
 
+**Related Engineering Docs:** [Medium `ARC-051`](https://kuldeep1a.medium.com/putting-a-public-browser-websocket-in-front-of-a-paid-voice-llm-without-getting-burned-1e905e7eb7ec) · [Medium `ARC-052`](https://kuldeep1a.medium.com/supervising-gemini-live-with-google-adk-the-480-ms-first-audio-gate-and-same-socket-session-aa977fa457be) · [Substack Edge-Case Deep Dive](https://kuldeep1a.substack.com/p/six-subtle-failure-modes-behind-a)
+
 _Documented by Kuldeep Dhangar_ · [LinkedIn](https://www.linkedin.com/in/Kuldeep1A) · [Live Site](https://gita.kuldeep1a.com)

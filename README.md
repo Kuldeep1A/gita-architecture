@@ -55,4 +55,4 @@ gita-architecture/
 
 **Tools & Workflow:** Built and documented with Gemini, ChatGPT, Claude, and their agentic tools to speed up coding and drafting - while **I own** the architecture, trade-offs, and understanding before building and after shipping, as I move toward AI and harness engineering.
 
-_Documented by Kuldeep Dhangar_ · [Live Site](https://gita.kuldeep1a.com) · [LinkedIn](https://www.linkedin.com/in/Kuldeep1A)
+_Documented by Kuldeep Dhangar_ · [LinkedIn](https://www.linkedin.com/in/Kuldeep1A) · [Live Site](https://gita.kuldeep1a.com)
